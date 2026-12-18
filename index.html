@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Seitsemän pelipäivää, neljä pelaajaa ja nelinpelikauden 2026 parhaat hetket.">
+<meta name="theme-color" content="#161810">
+<title>Nelinpeli 2026 · Kauden kooste</title>
+<style>
+:root{color-scheme:dark;--shell:#161810;--ink:#191a11;--cream:#fff8e6;--lime:#e0fa75;--purple:#c7afff;--pink:#ffa5bf;--line:#545747;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--shell);color:var(--cream)}button{font:inherit;cursor:pointer}button:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:4px}main{max-width:1160px;margin:auto;padding:20px 24px 16px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:12px}.brand{display:flex;align-items:center;gap:9px;font-weight:850;font-size:.95rem;letter-spacing:-.02em}.mark{width:24px;height:24px;display:grid;place-items:center;background:var(--lime);color:var(--ink);border-radius:50%;font-weight:900}.date,.count{color:#d2d2bd;font-variant-numeric:tabular-nums;font-size:.83rem}.progress{display:flex;gap:6px;margin:0 0 12px}.progress button{position:relative;flex:1;background:none;border:0;height:18px;padding:0}.progress button::after{content:"";position:absolute;inset:7px 0;background:#55594b;border-radius:20px}.progress button[aria-current="step"]::after{background:var(--lime)}.progress button.past::after{background:#a5ba55}
+.stage{touch-action:pan-y}.slide{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(530px,70vh,710px);padding:clamp(24px,5vh,64px) clamp(24px,5.1vw,76px);border-radius:16px;display:flex;flex-direction:column;justify-content:center;gap:18px;color:var(--ink);background:var(--cream)}.slide+ .slide{margin-top:16px}.ready .slide[hidden]{display:none}.ready .slide+ .slide{margin-top:0}.slide:focus{outline:none}.slide:focus-visible{outline:3px solid var(--cream);outline-offset:3px}.slide> :not(.court){position:relative;z-index:1}.lime{background:var(--lime)}.purple{background:var(--purple)}.pink{background:var(--pink)}.dark{background:#24271a;color:var(--cream)}.label{font-size:.77rem;line-height:1.4;font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin:0}.slide h1,.slide h2{margin:0;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-synthesis:none;letter-spacing:.025em;line-height:1.12}.score{margin:0;line-height:1;font-weight:750;letter-spacing:.01em}.slide h1{font-size:clamp(56px,min(10vw,16vh),138px)}.slide h2{font-size:clamp(44px,8.2vw,111px)}.slide h2.compact{font-size:clamp(39px,5.8vw,76px)}.slide p.lead{font-size:clamp(17px,2.1vw,24px);max-width:44ch;line-height:1.35;margin:0;font-weight:650}.intro .lead{max-width:none}.vs{display:inline-block;font-size:.65em;padding:0 .2em;opacity:.7}.court{position:absolute;z-index:0;pointer-events:none;width:65%;height:130%;right:-17%;top:-19%;border:5px solid currentColor;transform:rotate(-30deg);opacity:.2;background:linear-gradient(90deg,transparent 11%,currentColor 11% 11.6%,transparent 11.6% 88%,currentColor 88% 88.6%,transparent 88.6%),linear-gradient(0deg,transparent 20%,currentColor 20% 20.7%,transparent 20.7% 49.5%,currentColor 49.5% 50.5%,transparent 50.5% 79%,currentColor 79% 79.7%,transparent 79.7%)}.score{font-size:clamp(70px,13vw,168px);font-variant-numeric:tabular-nums}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:650px}.tile{border:1px solid currentColor;padding:15px 13px;border-radius:10px;display:grid;gap:4px}.tile strong{font-size:clamp(25px,4.2vw,52px);font-weight:900;letter-spacing:.01em;line-height:1}.tile span{font-weight:690;font-size:.87rem}.contrast{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:700px}.contrast .tile{padding:18px}.contrast strong{font-size:clamp(42px,8vw,95px)}.aside{max-width:57ch;margin:0;font-size:.9rem;line-height:1.4}.dark .aside{color:#d2d2bd}.chart{width:100%;height:clamp(183px,27vh,270px);display:block}.keys{display:flex;gap:16px;flex-wrap:wrap;font-size:.84rem;font-weight:690}.keys span::before{content:"";display:inline-block;width:12px;height:4px;background:var(--lime);margin:0 7px 3px 0;border-radius:2px}.keys span+span::before{background:var(--purple)}.day-list{width:100%;border-collapse:collapse;max-width:740px;font-size:clamp(13px,1.8vw,17px);text-align:left;font-variant-numeric:tabular-nums}.day-list th,.day-list td{padding:8px 7px;border-bottom:1px solid #191a1140}.day-list th:first-child,.day-list td:first-child{padding-left:0}.day-list th:last-child,.day-list td:last-child{text-align:right}.day-list tbody tr:last-child td{border-bottom:0}.bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:12px;gap:8px}.nav{justify-self:start;background:none;border:1px solid #797b68;color:var(--cream);border-radius:100px;padding:10px 15px;font-weight:760}.nav.next{justify-self:end;background:var(--lime);color:var(--ink);border-color:var(--lime)}.nav:disabled{opacity:.42;cursor:default}.native{display:none}.ready .native{display:grid}
+@media(max-width:620px){main{padding:12px 12px 10px}.top{margin-bottom:5px}.date{font-size:.72rem}.slide{min-height:clamp(475px,calc(100svh - 112px),650px);gap:15px;padding:26px 20px}.slide h1{font-size:clamp(47px,12vw,77px)}.slide h2{font-size:clamp(43px,11vw,70px)}.court{width:84%;right:-39%}.tile{padding:10px 7px}.tile span{font-size:.71rem}.contrast .tile{padding:11px 8px}.aside{font-size:.81rem}.nav{padding:8px 11px}.slide.table-slide{justify-content:center}.day-list th,.day-list td{padding:6px 4px}.chart-slide{gap:12px}}
+@media(prefers-reduced-motion:no-preference){.ready .slide:not([hidden]){animation:appear .24s ease-out}@keyframes appear{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:440px}.number{font-variant-numeric:tabular-nums}.score-small{font-size:.52em;font-weight:800;opacity:.72}
+.comparison{display:grid;gap:16px;max-width:670px;width:100%}.team-row{border:1px solid #191a1150;background:#191a110b;border-radius:12px;padding:12px 16px 15px}
+.dark .team-row{border-color:#a1a48e64;background:#ffffff06}.team-score{display:flex;align-items:end;justify-content:space-between;gap:12px;padding-bottom:8px}.team-score span{font-size:clamp(.88rem,2.1vw,1.22rem);font-weight:780}.team-score strong{font-size:clamp(34px,6.8vw,82px);font-weight:750;line-height:1;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.meter{height:clamp(11px,2.2vw,20px);border-radius:999px;background:#191a1121;overflow:hidden}.dark .meter{background:#ffffff1a}.meter span{height:100%;width:var(--fill);display:block;border-radius:inherit;transform-origin:left center}
+.jn .meter span,.day-dots .tight{background:#e0fa75}.de .meter span{background:#9e73ef}.purple .de .meter span{background:#7250bd}
+.contrast .jn{background:#e0fa75}.contrast .de{background:#c7afff}.turnaround .contrast{margin-top:5px}.turnaround .tile{container-type:inline-size}.turnaround .tile strong{white-space:nowrap;font-size:clamp(22px,23cqi,86px)}
+.day-dots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;max-width:650px}.day-dots span{display:grid;place-items:center;border:1px solid #191a1175;border-radius:7px;min-height:44px;font-size:clamp(.64rem,1.5vw,.9rem);font-weight:800}.day-dots .tight{border-color:#191a1133}
+.progress{gap:4px}.progress button{min-width:0}
+@media(max-width:620px){.comparison{gap:10px}.team-row{padding:10px 11px}.meter{height:12px}.day-dots{gap:3px}.day-dots span{min-height:34px}.chart-slide .compact{font-size:clamp(36px,9vw,54px)}}
+@media(prefers-reduced-motion:no-preference){.ready .slide:not([hidden]) .meter span{animation:bar-in .72s cubic-bezier(.2,.8,.2,1) both}.ready .slide:not([hidden]) .de .meter span{animation-delay:.09s}.ready .slide:not([hidden]) .number{animation:number-in .35s ease-out both}@keyframes bar-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes number-in{from{opacity:.42;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
+.slide h2.compact{font-size:clamp(32px,4.6vw,59px);text-wrap:balance;max-width:24ch}
+@media(max-width:620px){.slide h2.compact{font-size:clamp(27px,7vw,41px)}}
+.ball-grid{width:min(100%,560px);display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:clamp(4px,1vw,10px)}
+.ball-grid span{aspect-ratio:1;background:#191a1121;border-radius:50%}
+.ball-grid .extra-ball{background:#191a11;box-shadow:0 0 0 2px var(--purple),0 0 0 4px #191a11}
+.fact-baseline .meter span{background:#6f4a8e}.dark .fact-baseline .meter span{background:var(--purple)}
+.fact-peak .meter span{background:#232817}.dark .fact-peak .meter span{background:var(--lime)}
+@media(max-width:620px){.ball-grid{gap:5px}}
+.session-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;max-width:620px}
+.session-box{display:grid;align-content:start;gap:7px;border:1px solid #191a1150;border-radius:8px;padding:8px 6px}
+.session-date{font-size:clamp(.65rem,1.35vw,.92rem);font-weight:750}
+.session-balls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.session-balls span{width:100%;max-width:14px;aspect-ratio:1;border-radius:50%;background:#272c13}
+.set-dot-comparison{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:780px}
+.set-dot-comparison .team-score{flex-direction:column;align-items:start;gap:8px}
+.set-dot-comparison .team-score span{font-size:clamp(.8rem,1.65vw,1.1rem);line-height:1.25}
+.set-ball-grid{width:100%;grid-template-columns:repeat(13,minmax(0,1fr));gap:clamp(2px,.55vw,7px)}
+.set-ball-grid .played{background:#24251b}.set-ball-grid .unplayed{background:transparent;box-shadow:inset 0 0 0 1px #191a1155}
+.margin-grid{grid-template-columns:repeat(8,minmax(0,1fr));width:min(100%,390px);gap:clamp(5px,1vw,10px)}
+.margin-grid .close-ball{background:#191a11;box-shadow:inset 0 0 0 2px #191a11,inset 0 0 0 4px var(--purple)}
+@media(max-width:620px){.session-grid{gap:4px}.session-box{padding:7px 4px}.session-balls{gap:3px}.set-dot-comparison{gap:7px}.set-dot-comparison .team-row{padding:9px 7px}.set-ball-grid{gap:2px}.margin-grid{width:min(100%,280px)}}
+.team-dot-grid .team-0,.winner-mark.team-0{background:var(--lime)}
+.team-dot-grid .team-1,.winner-mark.team-1{background:var(--purple)}
+.frequency,.recovery-list{display:grid;gap:7px;max-width:640px}
+.frequency-row,.recovery-row{display:grid;grid-template-columns:64px minmax(0,1fr) 48px;align-items:center;gap:12px;padding:8px 10px;border-radius:8px}
+.frequency-row{background:#191a110b}.frequency-row.standout{background:#191a111c}.frequency-row>span:last-child,.recovery-row>strong:last-child{text-align:right;font-size:.88rem}
+.frequency-dots{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;max-width:250px}
+.frequency-dots span{aspect-ratio:1;max-width:19px;border-radius:50%;background:#191a1121}.frequency-dots .hit{background:#59652d}.standout .hit{background:#191a11}
+.recovery-row{background:#fff8e611}.recovery-sequence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:350px;gap:5px}
+.winner-mark{border-radius:8px;display:grid;place-items:center;min-height:36px;color:var(--ink);font-weight:750;font-size:.85rem}
+@media(max-width:620px){.frequency-row,.recovery-row{grid-template-columns:49px minmax(0,1fr) 34px;gap:7px;padding:7px 5px;font-size:.83rem}.frequency-dots,.recovery-sequence{gap:3px}.winner-mark{font-size:.64rem;min-height:30px}}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.month-legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.86rem;font-weight:720}
+.month-legend span{display:inline-flex;align-items:center;gap:6px}
+.month-legend i{width:12px;height:12px;border-radius:4px;box-shadow:inset 0 0 0 1px #191a1140}
+.month-legend .team-0,.month-set.team-0,.month-day.team-0 .month-date{background:#e0fa75}
+.month-legend .team-1,.month-set.team-1,.month-day.team-1 .month-date{background:#c7afff}
+.month-table{max-width:780px;width:100%;border-collapse:separate;border-spacing:0 6px;text-align:left;font-variant-numeric:tabular-nums}
+.month-table thead th{padding:0 8px 3px;font-size:.78rem;color:#545345;vertical-align:bottom}
+.month-table tbody :is(th,td){padding:6px 8px;background:#191a110b}
+.month-table tr> :first-child{border-radius:8px 0 0 8px}
+.month-table tr> :last-child{border-radius:0 8px 8px 0;text-align:right}
+.month-date{display:inline-block;border-radius:7px;padding:6px 8px;font-weight:850;font-size:.86rem;white-space:nowrap}
+.month-sequence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;max-width:330px}
+.month-set{border-radius:6px;min-height:30px;display:grid;place-items:center;font-weight:780;font-size:.78rem;white-space:nowrap}
+.month-total,.month-points{white-space:nowrap;font-size:clamp(.8rem,1.9vw,1.1rem);font-weight:780}
+@media(max-width:620px){
+  .month-table{border-spacing:0 5px}
+  .month-table thead th{font-size:.64rem;padding:0 3px 1px}
+  .month-table tbody :is(th,td){padding:5px 3px}
+  .month-date{font-size:.68rem;padding:4px}
+  .month-sequence{gap:2px}
+  .month-set{font-size:.56rem;min-height:25px;border-radius:4px}
+  .month-total,.month-points{font-size:.73rem}
+}
+</style>
+
+
+
+
+</head>
+<body>
+<main>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">↗</span> Nelinpelikausi</div><time class="date" datetime="2026-12-18">Tulokset 18.12.2026 asti</time></header>
+<nav class="progress" aria-label="Siirry vuosikoosteen korttiin" id="progress"></nav>
+<div class="stage" id="stage">
+<section class="slide lime intro" id="kausi" tabindex="-1" aria-labelledby="heading-kausi">
+  <div class="court" aria-hidden="true"></div>
+  <p class="label">Sulkapallon vuosikooste</p>
+  <h1 id="heading-kausi">Nelinpeli<br>2026</h1>
+  <p class="lead">Juhana &amp; Nooa <span class="vs">vs.</span> Daddy &amp; Elmo</p>
+</section>
+<section class="slide lime " id="pelimaara" tabindex="-1" aria-labelledby="heading-pelimaara">
+<p class="label">Pelit 4.11.–18.12.</p>
+<h2 class="compact" id="heading-pelimaara">7 pelipäivää ja 34 erää</h2>
+<p class="score number">1&nbsp;267</p>
+<p class="lead">palloa yhteensä</p>
+
+<div class="session-grid"><div class="session-box" role="img" aria-label="4.11. 4 erää">
+  <span class="session-date" aria-hidden="true">4.11.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="11.11. 5 erää">
+  <span class="session-date" aria-hidden="true">11.11.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="20.11. 5 erää">
+  <span class="session-date" aria-hidden="true">20.11.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="27.11. 5 erää">
+  <span class="session-date" aria-hidden="true">27.11.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="3.12. 5 erää">
+  <span class="session-date" aria-hidden="true">3.12.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="7.12. 5 erää">
+  <span class="session-date" aria-hidden="true">7.12.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="session-box" role="img" aria-label="18.12. 5 erää">
+  <span class="session-date" aria-hidden="true">18.12.</span>
+  <div class="session-balls" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+</div>
+<p class="aside">Jokainen merkki kuvaa yhtä pelattua erää.</p>
+
+</section>
+<section class="slide purple " id="pallot" tabindex="-1" aria-labelledby="heading-pallot">
+<p class="label">Voitetut pallot</p>
+<h2 class="compact" id="heading-pallot">Juhana ja Nooa voittivat 17 palloa enemmän</h2>
+<div class="comparison">
+<div class="team-row jn">
+  <div class="team-score"><span>Juhana &amp; Nooa</span><strong>642</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:100%"></span></div>
+</div>
+<div class="team-row de">
+  <div class="team-score"><span>Daddy &amp; Elmo</span><strong>625</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:97.35%"></span></div>
+</div>
+</div>
+</section>
+<section class="slide purple" id="palloero" tabindex="-1" aria-labelledby="heading-palloero">
+<p class="label">Kauden piste-ero mittakaavassa</p>
+<h2 class="compact" id="heading-palloero">Noin yksi pallo 75:tä kohti</h2>
+<div class="ball-grid" aria-hidden="true"><span class="extra-ball"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<p class="lead">Parien ero oli 17 palloa, kun kaudella pelattiin yhteensä 1&nbsp;267 palloa.</p>
+</section>
+<section class="slide dark " id="erat" tabindex="-1" aria-labelledby="heading-erat">
+<p class="label">Voitetut erät</p>
+<h2 class="compact" id="heading-erat">Juhana ja Nooa veivät erät 19–15</h2>
+<div class="comparison">
+<div class="team-row jn">
+  <div class="team-score"><span>Juhana &amp; Nooa</span><strong>19</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:95%"></span></div>
+</div>
+<div class="team-row de">
+  <div class="team-score"><span>Daddy &amp; Elmo</span><strong>15</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:75%"></span></div>
+</div>
+</div>
+</section>
+<section class="slide pink " id="paivat" tabindex="-1" aria-labelledby="heading-paivat">
+<p class="label">Voitetut pelipäivät</p>
+<h2 class="compact" id="heading-paivat">Pelipäivävoitot Juhanalle ja Nooalle 4–3</h2>
+<div class="comparison">
+<div class="team-row jn">
+  <div class="team-score"><span>Juhana &amp; Nooa</span><strong>4</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:80%"></span></div>
+</div>
+<div class="team-row de">
+  <div class="team-score"><span>Daddy &amp; Elmo</span><strong>3</strong></div>
+  <div class="meter" aria-hidden="true"><span style="--fill:60%"></span></div>
+</div>
+</div>
+</section>
+<section class="slide purple " id="tiukkaa" tabindex="-1" aria-labelledby="heading-tiukkaa">
+<p class="label">Pelipäivien tulokset</p>
+<h2 class="compact" id="heading-tiukkaa">Viisi pelipäivää päättyi erin 3–2</h2>
+<p class="score number">5 <span class="score-small">/ 7</span></p>
+<div class="day-dots" aria-hidden="true">
+  <span>4.11.</span><span class="tight">11.11.</span><span class="tight">20.11.</span><span>27.11.</span><span class="tight">3.12.</span><span class="tight">7.12.</span><span class="tight">18.12.</span>
+</div>
+<p class="aside">Korostetut päivät ratkesivat yhden erän erolla.</p>
+
+</section>
+<section class="slide pink turnaround" id="kaanne" tabindex="-1" aria-labelledby="heading-kaanne">
+<p class="label">18.12.2026</p>
+<h2 class="compact" id="heading-kaanne">Juhana ja Nooa voittivat päivän, Daddy ja Elmo pisteet</h2>
+<div class="contrast"><div class="tile jn"><strong>3–2</strong><span>Erät · Juhana &amp; Nooa</span></div><div class="tile de"><strong>94–84</strong><span>Pisteet · Daddy &amp; Elmo</span></div></div>
+<p class="lead">Daddy ja Elmo voittivat kymmenen palloa enemmän.</p>
+
+</section>
+<section class="slide purple turnaround" id="marraskuun-kaanne" tabindex="-1" aria-labelledby="heading-marraskuun-kaanne">
+<p class="label">20.11.2026</p>
+<h2 class="compact" id="heading-marraskuun-kaanne">Daddy ja Elmo voittivat päivän, Juhana ja Nooa pisteet</h2>
+<div class="contrast"><div class="tile de"><strong>3–2</strong><span>Erät · Daddy &amp; Elmo</span></div><div class="tile jn"><strong>93–81</strong><span>Pisteet · Juhana &amp; Nooa</span></div></div>
+<p class="lead">Juhana ja Nooa voittivat 12 palloa enemmän.</p>
+
+</section>
+<section class="slide lime " id="ennatys" tabindex="-1" aria-labelledby="heading-ennatys">
+<p class="label">27.11.2026</p>
+<h2 class="compact" id="heading-ennatys">Kauden pisin erä päättyi 27–25</h2>
+<div class="court" aria-hidden="true"></div>
+<p class="score number">52</p>
+<p class="lead">palloa Juhanan ja Nooan voittamassa erässä</p>
+
+</section>
+<section class="slide pink" id="eran-vertailu" tabindex="-1" aria-labelledby="heading-eran-vertailu">
+<p class="label">Täyspitkät erät</p>
+<h2 class="compact" id="heading-eran-vertailu">Lyhyin ja pisin täyspitkä erä</h2>
+<div class="comparison set-dot-comparison">
+  <div class="team-row fact-baseline">
+    <div class="team-score"><span>Lyhimmät · 20.11. · Juhana &amp; Nooa 21–9</span><strong>30</strong></div>
+    <div class="ball-grid set-ball-grid" aria-hidden="true"><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span><span class="unplayed"></span></div>
+  </div>
+  <div class="team-row fact-peak">
+    <div class="team-score"><span>Pisin · 27.11. · Juhana &amp; Nooa 27–25</span><strong>52</strong></div>
+    <div class="ball-grid set-ball-grid" aria-hidden="true"><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span><span class="played"></span></div>
+  </div>
+</div>
+<p class="aside">Pisin erä kesti 22 palloa pidempään. Tulos 21–9 kirjattiin 20.11. kahdesti.</p>
+</section>
+<section class="slide purple" id="kahden-pallon-erat" tabindex="-1" aria-labelledby="heading-kahden-pallon-erat">
+<p class="label">Täyspitkät erät</p>
+<h2 class="compact" id="heading-kahden-pallon-erat">Joka neljäs erä ratkesi kahdella pisteellä</h2>
+<div class="ball-grid margin-grid" aria-hidden="true"><span></span><span></span><span class="close-ball"></span><span></span><span class="close-ball"></span><span></span><span></span><span class="close-ball"></span><span></span><span></span><span></span><span class="close-ball"></span><span></span><span></span><span class="close-ball"></span><span></span><span></span><span></span><span></span><span class="close-ball"></span><span></span><span></span><span></span><span class="close-ball"></span><span></span><span class="close-ball"></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<p class="lead">8 täyspitkää erää 32:sta päättyi kahden pisteen eroon.</p>
+<p class="aside">Erät näkyvät pelijärjestyksessä. Tummat merkit ovat kahden pisteen eriä.</p>
+</section>
+<section class="slide dark" id="tiukkojen-erien-voitot" tabindex="-1" aria-labelledby="heading-tiukkojen-erien-voitot">
+  <p class="label">Kahden pisteen erät</p>
+  <h2 class="compact" id="heading-tiukkojen-erien-voitot">Juhana ja Nooa veivät 6 tiukkaa erää 8:sta</h2>
+  <div class="ball-grid margin-grid team-dot-grid" aria-hidden="true"><span class="team-0"></span><span class="team-0"></span><span class="team-0"></span><span class="team-1"></span><span class="team-0"></span><span class="team-1"></span><span class="team-0"></span><span class="team-0"></span></div>
+<div class="keys"><span>Juhana &amp; Nooa · 6</span><span>Daddy &amp; Elmo · 2</span></div>
+<p class="aside">Jokainen merkki kuvaa yhtä kahden pisteen erolla ratkennutta erää pelijärjestyksessä.</p>
+
+</section>
+<section class="slide lime" id="yleisin-eratulos" tabindex="-1" aria-labelledby="heading-yleisin-eratulos">
+  <p class="label">Täyspitkien erien lukemat</p>
+  <h2 class="compact" id="heading-yleisin-eratulos">21–18 oli yleisin erätulos</h2>
+  <div class="frequency"><div class="frequency-row standout"><strong>21–18</strong><div class="frequency-dots" aria-hidden="true"><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span></div><span>9 kpl</span></div><div class="frequency-row"><strong>21–15</strong><div class="frequency-dots" aria-hidden="true"><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span></span><span></span><span></span><span></span></div><span>5 kpl</span></div><div class="frequency-row"><strong>21–17</strong><div class="frequency-dots" aria-hidden="true"><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span></span><span></span><span></span><span></span><span></span></div><span>4 kpl</span></div><div class="frequency-row"><strong>21–19</strong><div class="frequency-dots" aria-hidden="true"><span class="hit"></span><span class="hit"></span><span class="hit"></span><span class="hit"></span><span></span><span></span><span></span><span></span><span></span></div><span>4 kpl</span></div></div>
+<p class="aside">Tulos 21–18 kirjattiin yhdeksän kertaa. Mukana ovat molempien parien voitot.</p>
+
+</section>
+<section class="slide dark" id="avauseeran-jalkeen" tabindex="-1" aria-labelledby="heading-avauseeran-jalkeen">
+  <p class="label">Pelipäivän käänteet</p>
+  <h2 class="compact" id="heading-avauseeran-jalkeen">Avauserän hävinnyt pari voitti päivän kolmesti</h2>
+  <div class="recovery-list"><div class="recovery-row"><strong>4.11.</strong><div class="recovery-sequence" role="img" aria-label="Erävoittajat järjestyksessä: Daddy &amp; Elmo, Juhana &amp; Nooa, Juhana &amp; Nooa, Juhana &amp; Nooa"><span class="winner-mark team-1">D&amp;E</span><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-0">J&amp;N</span></div><strong>3–1</strong></div><div class="recovery-row"><strong>11.11.</strong><div class="recovery-sequence" role="img" aria-label="Erävoittajat järjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Daddy &amp; Elmo, Juhana &amp; Nooa, Daddy &amp; Elmo"><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-1">D&amp;E</span><span class="winner-mark team-1">D&amp;E</span><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-1">D&amp;E</span></div><strong>3–2</strong></div><div class="recovery-row"><strong>3.12.</strong><div class="recovery-sequence" role="img" aria-label="Erävoittajat järjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Juhana &amp; Nooa, Daddy &amp; Elmo, Daddy &amp; Elmo"><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-1">D&amp;E</span><span class="winner-mark team-0">J&amp;N</span><span class="winner-mark team-1">D&amp;E</span><span class="winner-mark team-1">D&amp;E</span></div><strong>3–2</strong></div></div>
+<div class="keys"><span>J&amp;N · Juhana &amp; Nooa</span><span>D&amp;E · Daddy &amp; Elmo</span></div>
+<p class="aside">Jokainen merkki näyttää yhden erän voittajan. Oikealla on päivän lopputulos voittajaparin näkökulmasta.</p>
+
+</section>
+<section class="slide dark" id="ennatyspaiva" tabindex="-1" aria-labelledby="heading-ennatyspaiva">
+<p class="label">Pallot pelipäivää kohden</p>
+<h2 class="compact" id="heading-ennatyspaiva">Ennätyspäivä ylitti keskiarvon 18 pallolla</h2>
+<div class="comparison">
+  <div class="team-row fact-baseline">
+    <div class="team-score"><span>Kauden keskiarvo</span><strong>181</strong></div>
+    <div class="meter" aria-hidden="true"><span style="--fill:90.95%"></span></div>
+  </div>
+  <div class="team-row fact-peak">
+    <div class="team-score"><span>Runsaspisteisin päivä, 27.11.</span><strong>199</strong></div>
+    <div class="meter" aria-hidden="true"><span style="--fill:100%"></span></div>
+  </div>
+</div>
+<p class="aside">Kauden keskiarvo on laskettu seitsemästä pelipäivästä.</p>
+</section>
+<section class="slide dark chart-slide" id="kertymat" tabindex="-1" aria-labelledby="heading-kertymat">
+<p class="label">Kauden kulku</p>
+<h2 class="compact" id="heading-kertymat">Pisteet erä erältä</h2>
+<canvas class="chart" data-series="points" role="img"></canvas>
+<div class="keys"><span>Juhana &amp; Nooa</span><span>Daddy &amp; Elmo</span></div>
+<p class="aside chart-note">Pisteet erä kerrallaan · 642–625</p>
+
+</section>
+<section class="slide dark chart-slide" id="erakertyma" tabindex="-1" aria-labelledby="heading-erakertyma">
+<p class="label">Kauden kulku</p>
+<h2 class="compact" id="heading-erakertyma">Voitetut erät erä erältä</h2>
+<canvas class="chart" data-series="sets" role="img"></canvas>
+<div class="keys"><span>Juhana &amp; Nooa</span><span>Daddy &amp; Elmo</span></div>
+<p class="aside chart-note">Erävoitot erä kerrallaan · 19–15</p>
+
+</section>
+<section class="slide dark chart-slide" id="voittokertyma" tabindex="-1" aria-labelledby="heading-voittokertyma">
+<p class="label">Kauden kulku</p>
+<h2 class="compact" id="heading-voittokertyma">Pelipäivävoitot päivä päivältä</h2>
+<canvas class="chart" data-series="days" role="img"></canvas>
+<div class="keys"><span>Juhana &amp; Nooa</span><span>Daddy &amp; Elmo</span></div>
+<p class="aside chart-note">Voitot pelipäivittäin · 4–3</p>
+
+</section>
+<section class="slide  table-slide" id="tulokset" tabindex="-1" aria-labelledby="heading-tulokset">
+<p class="label">Pelipäiväkirja</p>
+<h2 class="compact" id="heading-tulokset">Marraskuun tulokset</h2>
+<div class="month-legend"><span><i class="team-0"></i>Juhana &amp; Nooa</span><span><i class="team-1"></i>Daddy &amp; Elmo</span></div>
+<table class="month-table">
+  <thead><tr><th scope="col">Päivä</th><th scope="col">Erävoittajat järjestyksessä</th><th scope="col">Erät</th><th scope="col">Pisteet</th></tr></thead>
+  <tbody><tr class="month-day team-0">
+  <th scope="row"><span class="month-date">4.11.</span><span class="visually-hidden"> Päivän voittajat Juhana &amp; Nooa</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Daddy &amp; Elmo, Juhana &amp; Nooa, Juhana &amp; Nooa, Juhana &amp; Nooa"><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 18–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–18">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 22–20">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–17">J&amp;N</span></div></td>
+  <td class="month-total">3–1</td>
+  <td class="month-points">82–76</td>
+</tr>
+<tr class="month-day team-1">
+  <th scope="row"><span class="month-date">11.11.</span><span class="visually-hidden"> Päivän voittajat Daddy &amp; Elmo</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Daddy &amp; Elmo, Juhana &amp; Nooa, Daddy &amp; Elmo"><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–19">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 17–21">D&amp;E</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 18–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 23–21">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 6–11">D&amp;E</span></div></td>
+  <td class="month-total">2–3</td>
+  <td class="month-points">85–93</td>
+</tr>
+<tr class="month-day team-1">
+  <th scope="row"><span class="month-date">20.11.</span><span class="visually-hidden"> Päivän voittajat Daddy &amp; Elmo</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Daddy &amp; Elmo, Daddy &amp; Elmo, Juhana &amp; Nooa, Daddy &amp; Elmo, Juhana &amp; Nooa"><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 15–21">D&amp;E</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 17–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–9">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 19–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–9">J&amp;N</span></div></td>
+  <td class="month-total">2–3</td>
+  <td class="month-points">93–81</td>
+</tr>
+<tr class="month-day team-0">
+  <th scope="row"><span class="month-date">27.11.</span><span class="visually-hidden"> Päivän voittajat Juhana &amp; Nooa</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Juhana &amp; Nooa, Juhana &amp; Nooa, Juhana &amp; Nooa, Daddy &amp; Elmo, Juhana &amp; Nooa"><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–15">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 27–25">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–15">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 17–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–16">J&amp;N</span></div></td>
+  <td class="month-total">4–1</td>
+  <td class="month-points">107–92</td>
+</tr>
+</tbody>
+</table>
+<p class="aside">Päivämäärän väri kertoo päivän voittajan. Erissä ja pisteissä Juhana &amp; Nooa ensin.</p>
+</section>
+<section class="slide  table-slide" id="joulukuun-tulokset" tabindex="-1" aria-labelledby="heading-joulukuun-tulokset">
+<p class="label">Pelipäiväkirja</p>
+<h2 class="compact" id="heading-joulukuun-tulokset">Joulukuun tulokset</h2>
+<div class="month-legend"><span><i class="team-0"></i>Juhana &amp; Nooa</span><span><i class="team-1"></i>Daddy &amp; Elmo</span></div>
+<table class="month-table">
+  <thead><tr><th scope="col">Päivä</th><th scope="col">Erävoittajat järjestyksessä</th><th scope="col">Erät</th><th scope="col">Pisteet</th></tr></thead>
+  <tbody><tr class="month-day team-1">
+  <th scope="row"><span class="month-date">3.12.</span><span class="visually-hidden"> Päivän voittajat Daddy &amp; Elmo</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Juhana &amp; Nooa, Daddy &amp; Elmo, Daddy &amp; Elmo"><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–14">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 21–23">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–15">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 18–21">D&amp;E</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 11–21">D&amp;E</span></div></td>
+  <td class="month-total">2–3</td>
+  <td class="month-points">92–94</td>
+</tr>
+<tr class="month-day team-0">
+  <th scope="row"><span class="month-date">7.12.</span><span class="visually-hidden"> Päivän voittajat Juhana &amp; Nooa</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Juhana &amp; Nooa, Juhana &amp; Nooa, Daddy &amp; Elmo"><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–19">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 18–21">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–19">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–15">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 18–21">D&amp;E</span></div></td>
+  <td class="month-total">3–2</td>
+  <td class="month-points">99–95</td>
+</tr>
+<tr class="month-day team-0">
+  <th scope="row"><span class="month-date">18.12.</span><span class="visually-hidden"> Päivän voittajat Juhana &amp; Nooa</span></th>
+  <td><div class="month-sequence" role="img" aria-label="Erävoittajat pelijärjestyksessä: Juhana &amp; Nooa, Daddy &amp; Elmo, Daddy &amp; Elmo, Juhana &amp; Nooa, Juhana &amp; Nooa"><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–18">J&amp;N</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 12–21">D&amp;E</span><span class="month-set team-1" title="Erävoittaja Daddy &amp; Elmo, pisteet 9–19">D&amp;E</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–18">J&amp;N</span><span class="month-set team-0" title="Erävoittaja Juhana &amp; Nooa, pisteet 21–18">J&amp;N</span></div></td>
+  <td class="month-total">3–2</td>
+  <td class="month-points">84–94</td>
+</tr>
+</tbody>
+</table>
+<p class="aside">Päivämäärän väri kertoo päivän voittajan. Erissä ja pisteissä Juhana &amp; Nooa ensin.</p>
+</section>
+
+</div>
+<nav class="bottom native" aria-label="Koosteen selaus"><button class="nav" id="prev" type="button">← Edellinen</button><span class="count" id="count" role="status"></span><button class="nav next" id="next" type="button">Seuraava →</button></nav>
+</main>
+<script>
+const days = [
+  { label: '4.11.', sets: [[18,21],[21,18],[22,20],[21,17]] },
+  { label: '11.11.', sets: [[21,19],[17,21],[18,21],[23,21],[6,11]] },
+  { label: '20.11.', sets: [[15,21],[17,21],[21,9],[19,21],[21,9]] },
+  { label: '27.11.', sets: [[21,15],[27,25],[21,15],[17,21],[21,16]] },
+  { label: '3.12.', sets: [[21,14],[21,23],[21,15],[18,21],[11,21]] },
+  { label: '7.12.', sets: [[21,19],[18,21],[21,19],[21,15],[18,21]] },
+  { label: '18.12.', sets: [[21,18],[12,21],[9,19],[21,18],[21,18]] }
+];
+const sumPairs = pairs => pairs.reduce(([a,b], [x,y]) => [a+x,b+y], [0,0]);
+const wins = ([a,b]) => [Number(a>b), Number(b>a)];
+function cumulative(pairs) {
+  const values = [[0,0]];
+  for (const pair of pairs) values.push(sumPairs([values.at(-1), pair]));
+  return values;
+}
+const allSets = days.flatMap(day => day.sets);
+const charts = {
+  points: { series: cumulative(allSets), interval: 200, lastTick: 800, description: 'Pisteet erä kerrallaan' },
+  sets: { series: cumulative(allSets.map(wins)), interval: 5, lastTick: 20, description: 'Erävoitot erä kerrallaan' },
+  days: { series: cumulative(days.map(day => wins(sumPairs(day.sets.map(wins))))), interval: 1, lastTick: 4, description: 'Voitot pelipäivittäin' }
+};
+const slides = Array.from(document.querySelectorAll('.slide'));
+const progress = document.querySelector('#progress');
+const prev = document.querySelector('#prev');
+const next = document.querySelector('#next');
+const count = document.querySelector('#count');
+const steps = slides.map((slide, index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.setAttribute('aria-label', slide.querySelector('h1,h2').innerText.replace(/\s+/g, " ").trim());
+  button.addEventListener('click', () => showSlide(index, true));
+  progress.append(button);
+  return button;
+});
+let active = 0;
+
+function showSlide(index, focus = false, updateHash = true) {
+  active = index;
+  slides.forEach((slide, i) => { slide.hidden = i !== index; });
+  steps.forEach((step, i) => {
+    step.classList.toggle('past', i < index);
+    if (i === index) step.setAttribute('aria-current', 'step');
+    else step.removeAttribute('aria-current');
+  });
+  count.textContent = (index + 1) + ' / ' + slides.length;
+  prev.disabled = index === 0;
+  next.textContent = index === slides.length - 1 ? 'Alkuun ↺' : 'Seuraava →';
+  if (updateHash) history.replaceState(null, '', '#' + slides[index].id);
+  if (focus) {
+    slides[index].focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+  drawChart();
+}
+function indexFromHash() {
+  return Math.max(0, slides.findIndex(slide => '#' + slide.id === location.hash));
+}
+function drawChart() {
+  const slide = slides[active];
+  const canvas = slide.querySelector('[data-series]');
+  if (!canvas) return;
+  const context = canvas.getContext('2d');
+  const chartType = canvas.dataset.series;
+  const note = slide.querySelector('.chart-note');
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  if (!width || !height || !context) return;
+  const pixelRatio = window.devicePixelRatio || 1;
+  canvas.width = width * pixelRatio;
+  canvas.height = height * pixelRatio;
+  context.scale(pixelRatio,pixelRatio);
+  const {series, interval, lastTick, description} = charts[chartType];
+  const end = series.length - 1;
+  const x = n => 34 + (width - 51) * n / end;
+  const y = n => height - 23 - (height - 36) * n / lastTick;
+  context.font = '12px system-ui, sans-serif';
+  context.fillStyle = '#d2d2bd';
+  for (let n = 0; n <= lastTick; n += interval) {
+    context.strokeStyle = '#5c634b';
+    context.lineWidth = 1;
+    context.setLineDash([3,5]);
+    context.beginPath();
+    context.moveTo(x(0), y(n));
+    context.lineTo(x(end), y(n));
+    context.stroke();
+    context.textAlign = 'right';
+    context.fillText(String(n), x(0)-7, y(n)+4);
+  }
+  context.textAlign = 'center';
+  const ticks = chartType === 'days'
+    ? ['Alku', ...days.map(day => day.label)].map((label,i) => [i,label])
+    : [[0,'Alku'],[8,'8'],[16,'16'],[24,'24'],[34,'34']];
+  for (const [index, label] of ticks) context.fillText(label,x(index),height-4);
+  ['#e0fa75','#c7afff'].forEach((color, player) => {
+    context.beginPath();
+    series.forEach((pair, index) => {
+      if (index) context.lineTo(x(index),y(pair[player]));
+      else context.moveTo(x(index),y(pair[player]));
+    });
+    context.setLineDash(player ? [7,5] : []);
+    context.strokeStyle = color;
+    context.lineWidth = 2.6;
+    context.stroke();
+    context.setLineDash([]);
+    context.fillStyle = color;
+    series.forEach((pair,index) => {
+      context.beginPath();
+      context.arc(x(index), y(pair[player]), chartType === 'days' ? 3.2 : 2, 0, Math.PI*2);
+      context.fill();
+    });
+  });
+  const result = series.at(-1);
+  note.textContent = description + ' · ' + result.join('–');
+  canvas.setAttribute('aria-label', description + '. Juhana ja Nooa ' + result[0] + ', Daddy ja Elmo ' + result[1] + '.');
+}
+prev.addEventListener('click', () => showSlide(active - 1, true));
+next.addEventListener('click', () => showSlide((active + 1) % slides.length, true));
+window.addEventListener('hashchange', () => showSlide(indexFromHash(), false, false));
+window.addEventListener('resize', drawChart);
+window.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const offset = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+  if (!offset) return;
+  const target = active + offset;
+  if (target >= 0 && target < slides.length) {
+    event.preventDefault();
+    showSlide(target, true);
+  }
+});
+const stage = document.querySelector('#stage');
+let swipe;
+stage.addEventListener('touchstart', event => { swipe = event.touches[0]; }, {passive:true});
+stage.addEventListener('touchend', event => {
+  if (!swipe) return;
+  const {clientX,clientY} = event.changedTouches[0];
+  const dx = clientX - swipe.clientX;
+  const dy = clientY - swipe.clientY;
+  swipe = null;
+  if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy)*1.5) return;
+  const target = active + (dx < 0 ? 1 : -1);
+  if (target >= 0 && target < slides.length) showSlide(target, true);
+}, {passive:true});
+document.documentElement.classList.add('ready');
+showSlide(indexFromHash(), false, false);
+</script>
+</body>
+</html>
